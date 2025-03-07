@@ -122,151 +122,151 @@ Outcomes: Preparation for diverse technology roles (Developer, PM, Sales, Consul
 
 ---
 
-![](./assets/aizat.png)
+![bg contain](./assets/aizat.png)
 
 ---
 
-![](./assets/alana.png)
+![bg contain](./assets/alana.png)
 
 ---
 
-![](./assets/alejandra.png)
+![bg contain](./assets/alejandra.png)
 
 ---
-![](./assets/alejandro.png)
-
----
-
-![](./assets/amanda.png)
+![bg contain](./assets/alejandro.png)
 
 ---
 
-![](./assets/andrew-c.png)
+![bg contain](./assets/amanda.png)
 
 ---
 
-![](./assets/andrew.png)
+![bg contain](./assets/andrew-c.png)
 
 ---
 
-![](./assets/anna.png)
+![bg contain](./assets/andrew.png)
 
 ---
 
-![](./assets/annie.png)
+![bg contain](./assets/anna.png)
 
 ---
 
-![](./assets/brenda.png)
+![bg contain](./assets/annie.png)
 
 ---
 
-![](./assets/brian.png)
+![bg contain](./assets/brenda.png)
 
 ---
 
-![](./assets/carlos.png)
+![bg contain](./assets/brian.png)
 
 ---
 
-![](./assets/darryl.png)
+![bg contain](./assets/carlos.png)
 
 ---
 
-![](./assets/dmitrii.png)
+![bg contain](./assets/darryl.png)
 
 ---
 
-![](./assets/dustin.png)
-
----
-![](./assets/dylan.png)
-
----
-![](./assets/fidel.png)
+![bg contain](./assets/dmitrii.png)
 
 ---
 
-![](./assets/jazmin.png)
+![bg contain](./assets/dustin.png)
+
+---
+![bg contain](./assets/dylan.png)
+
+---
+![bg contain](./assets/fidel.png)
 
 ---
 
-![](./assets/jazmine.png)
-
----
-![](./assets/john.png)
-
----
-![](./assets/jose-m.png)
+![bg contain](./assets/jazmin.png)
 
 ---
 
-![](./assets/jose-p.png)
+![bg contain](./assets/jazmine.png)
+
+---
+![bg contain](./assets/john.png)
+
+---
+![bg contain](./assets/jose-m.png)
 
 ---
 
-![](./assets/josseph.png)
+![bg contain](./assets/jose-p.png)
 
 ---
 
-![](./assets/jp.png)
+![bg contain](./assets/josseph.png)
 
 ---
 
-![](./assets/kat.png)
+![bg contain](./assets/jp.png)
 
 ---
 
-![](./assets/kiowa-1.png)
+![bg contain](./assets/kat.png)
 
 ---
 
-![](./assets/kiowa-2.png)
+![bg contain](./assets/kiowa-1.png)
+
+---
+
+![bg contain](./assets/kiowa-2.png)
 
 
 ---
 
-![](./assets/lateef.png)
+![bg contain](./assets/lateef.png)
 
 ---
 
-![](./assets/maya.png)
+![bg contain](./assets/maya.png)
 
 ---
 
-![](./assets/miroslava.png)
+![bg contain](./assets/miroslava.png)
 
 ---
 
-![](./assets/reid.png)
+![bg contain](./assets/reid.png)
 
 ---
 
-![](./assets/samuel.png)
+![bg contain](./assets/samuel.png)
 
 ---
 
-![](./assets/sap.png)
+![bg contain](./assets/sap.png)
 
 ---
 
-![](./assets/sara.png)
+![bg contain](./assets/sara.png)
 
 ---
 
-![](./assets/thierry.png)
+![bg contain](./assets/thierry.png)
 
 ---
 
-![](./assets/will.png)
+![bg contain](./assets/will.png)
 
 ---
 
-![](./assets/ximena.png)
+![bg contain](./assets/ximena.png)
 
 ---
 
-![](./assets/yanet.png)
+![bg contain](./assets/yanet.png)
 
 ---
 
@@ -274,6 +274,7 @@ Outcomes: Preparation for diverse technology roles (Developer, PM, Sales, Consul
 
 <!-- - Upcoming milestones and next steps. -->
 
+- Do you know anyone that would be interested in working with a trainee?
 - Thank you for your leadership and support
 
 
