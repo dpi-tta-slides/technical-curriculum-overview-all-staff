@@ -1,7 +1,7 @@
 {
-  "name": "marp-cli-example",
+  "name": "slides-technical-curriculum-overview",
   "version": "0.0.0",
-  "author": "Yuki Hattori <yukihattori1116@gmail.com>",
+  "author": "Ian Heraty",
   "license": "WTFPL",
   "private": true,
   "scripts": {
@@ -9,7 +9,7 @@
     "deck": "marp --no-stdin PITCHME.md -o public/index.html && ncp assets public/assets",
     "og-image": "marp --no-stdin PITCHME.md -o public/og-image.jpg",
     "start": "marp -ps .",
-    "vercel-build": "MARP_USER=root CHROME_PATH=$(npx @puppeteer/browsers install chrome@stable --path $(realpath ./tmp) | awk '{print $2}') npm run build"
+    "vercel-build": "yum install nss mesa-libgbm -y && MARP_USER=root CHROME_PATH=$(npx -y @puppeteer/browsers@latest install chrome@stable --path $(realpath ./tmp) | awk '{print $2}') npm run build"
   },
   "devDependencies": {
     "@marp-team/marp-cli": "^4.1.2",

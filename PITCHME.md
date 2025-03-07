@@ -1,7 +1,6 @@
 ---
 marp: true
 title: Technical Curriculum Overview (All Staff)
-theme: uncover
 transition: fade
 paginate: true
 _paginate: false
@@ -11,7 +10,7 @@ _paginate: false
 
 ---
 
-## Slide 1: Introduction
+## Introduction
 Brief personal introduction and professional background.
 Your role and connection to the program.
 
@@ -19,14 +18,14 @@ Your role and connection to the program.
 
 ---
 
-## Slide 2: Program Overview
+## Program Overview
 Mission: Training non-traditional talent for roles in tech.
 Audience: Career changers, individuals without STEM backgrounds.
 Outcomes: Preparation for diverse roles (Developer, PM, Sales, Consultant, QA, Cybersecurity, etc.).
 
 ---
 
-## Slide 3: Our Values
+## Our Values
 
 - Community, Welcoming diverse backgrounds.
 - Practical, hands-on learning.
@@ -36,7 +35,7 @@ Outcomes: Preparation for diverse roles (Developer, PM, Sales, Consultant, QA, C
 
 ---
 
-## Slide 3: Practical, Project-Based Learning
+## Practical, Project-Based Learning
 
 - Real-world, hands-on projects.
 - Automated testing and feedback loops.
@@ -44,7 +43,7 @@ Outcomes: Preparation for diverse roles (Developer, PM, Sales, Consultant, QA, C
 
 ---
 
-## Slide 4: Technical Stack & Tools
+## Technical Stack & Tools
 
 - Languages and frameworks: Ruby, Rails, Sinatra, HTML, CSS, JavaScript.
 - Tools: VS Code, Git/GitHub, Render (deployment), Codespaces.
@@ -52,13 +51,13 @@ Outcomes: Preparation for diverse roles (Developer, PM, Sales, Consultant, QA, C
 
 ---
 
-## Slide 5: T-Shaped Learning Philosophy
+## T-Shaped Learning Philosophy
 
 - Broad foundational tech skills combined with deep expertise in specialized areas.
 - Importance of adaptability, continuous learning, and practical problem-solving.
 - Strong integration of professional skills (communication, agile practices, teamwork).
 
-## Slide 5: Example Curriculum Flow
+## Example Curriculum Flow
 
 - INTRO: Foundations (HTML/CSS, Object Oriented Programming (Ruby), Basic Web Development (Sinatra), REST API, workflow tools).
 - SDF: Advanced full stack web development (Advanced Web Development (Rails), databases, authentication, authorization, version control, collaboration, security, etc.).
@@ -66,13 +65,15 @@ Outcomes: Preparation for diverse roles (Developer, PM, Sales, Consultant, QA, C
 
 ---
 
-## Slide 6: Measuring Impact & Outcomes
+## Measuring Impact & Outcomes
 
 - Proven trainee outcomes: exceeding employer expectations.
 - Graduates successfully transitioning into diverse technology roles.
 - Positive industry and trainee feedback.
 
-## Slide 6: Challenges & Future Considerations
+---
+
+## Challenges & Future Considerations
 
 - Scaling the program for broader audiences.
 - Balancing depth, effectiveness, and affordability.
@@ -80,7 +81,9 @@ Outcomes: Preparation for diverse roles (Developer, PM, Sales, Consultant, QA, C
 
 <!-- ai + outsourcing challenges investment in jr talent -->
 
-## Slide 6: Strategic Options (High-Level)
+---
+
+## Strategic Options (High-Level)
 
 - Continue licensing proven third-party curricula (current model).
 - Transition toward more internal curriculum ownership (resource-intensive).
@@ -88,12 +91,14 @@ Outcomes: Preparation for diverse roles (Developer, PM, Sales, Consultant, QA, C
 
 ---
 
-## Slide 7: Highlighted Success Stories
+## Highlighted Success Stories
 
 - Brief profiles of successful trainee outcomes.
 - Examples of trainees' career growth and achievements.
 
-## Slide 7: Looking Ahead
+---
+
+## Looking Ahead
 
 - Upcoming milestones and next steps.
 - Importance of staff collaboration for program success.
@@ -104,6 +109,10 @@ would love to be able to give every son/daughter of illinois a rich aunt/uncle t
 
 -->
 
-## Slide 7: Q&A
+---
+
+<!-- TODO: linkedin job announcement images -->
+
+## Q&A
 
 - Open discussion, gather feedback, answer questions.
