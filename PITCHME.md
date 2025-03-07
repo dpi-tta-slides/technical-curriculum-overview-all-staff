@@ -115,7 +115,7 @@ Outcomes: Preparation for diverse technology roles (Developer, PM, Sales, Consul
 
 ---
 
-## Highlighted Success Stories
+## Success Stories
 
 <!-- - Brief profiles of successful trainee outcomes. -->
 <!-- - Examples of trainees' career growth and achievements. -->
@@ -123,12 +123,160 @@ Outcomes: Preparation for diverse technology roles (Developer, PM, Sales, Consul
 
 <!-- TODO: linkedin job announcement images -->
 
+![](./assets/aizat.png)
+
+---
+
+![](./assets/alana.png)
+
+---
+
+![](./assets/alejandra.png)
+
+---
+![](./assets/alejandro.png)
+
+---
+
+![](./assets/amanda.png)
+
+---
+
+![](./assets/andrew-c.png)
+
+---
+
+![](./assets/andrew.png)
+
+---
+
+![](./assets/anna.png)
+
+---
+
+![](./assets/annie.png)
+
+---
+
+![](./assets/brenda.png)
+
+---
+
+![](./assets/brian.png)
+
+---
+
+![](./assets/carlos.png)
+
+---
+
+![](./assets/darryl.png)
+
+---
+
+![](./assets/dmitrii.png)
+
+---
+
+![](./assets/dustin.png)
+
+---
+![](./assets/dylan.png)
+
+---
+![](./assets/fidel.png)
+
+---
+
+![](./assets/jazmin.png)
+
+---
+
+![](./assets/jazmine.png)
+
+---
+![](./assets/john.png)
+
+---
+![](./assets/jose-m.png)
+
+---
+
+![](./assets/jose-p.png)
+
+---
+
+![](./assets/josseph.png)
+
+---
+
+![](./assets/jp.png)
+
+---
+
+![](./assets/kat.png)
+
+---
+
+![](./assets/kiowa-1.png)
+
+---
+
+![](./assets/kiowa-2.png)
+
+
+---
+
+![](./assets/lateef.png)
+
+---
+
+![](./assets/maya.png)
+
+---
+
+![](./assets/miroslava.png)
+
+---
+
+![](./assets/reid.png)
+
+---
+
+![](./assets/samuel.png)
+
+---
+
+![](./assets/sap.png)
+
+---
+
+![](./assets/sara.png)
+
+---
+
+![](./assets/thierry.png)
+
+---
+
+![](./assets/will.png)
+
+---
+
+![](./assets/ximena.png)
+
+---
+
+![](./assets/yanet.png)
+
 ---
 
 ## Looking Ahead
 
 <!-- - Upcoming milestones and next steps. -->
-- Importance of staff collaboration for program success.
+
+- Thank you for your leadership and support
+
 
 <!-- 
 
@@ -136,8 +284,8 @@ would love to be able to give every son/daughter of illinois a rich aunt/uncle t
 
 -->
 
----
+<!-- --- -->
 
-## Q&A
+<!-- ## Q&A -->
 
 <!-- - Open discussion, gather feedback, answer questions. -->
