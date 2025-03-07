@@ -77,9 +77,9 @@ Outcomes: Preparation for diverse technology roles (Developer, PM, Sales, Consul
 
 ## Example Curriculum Flow
 
-- INTRO: Foundations (HTML/CSS, Object Oriented Programming (Ruby), Basic Web Development (Sinatra), REST API, workflow tools).
-- SDF: Advanced full stack web development (Advanced Web Development (Rails), databases, authentication, authorization, version control, collaboration, security, etc.).
-- BRIDGE: Continuous learning (launch plans, learning goal documents, Python/Django, data structures & algorithms, coding interview prep, etc.).
+1. **INTRO**: HTML/CSS, object oriented programming, basic web development, REST API, workflow tools.
+2. **SDF**: Advanced web development, databases, authentication, authorization, version control, collaboration, security, product development, etc.
+3. **BRIDGE**: Continuous learning, launch plans, learning goal documents, next stack (eg Python/Django), data structures & algorithms, coding interview prep, etc.
 
 ---
 
