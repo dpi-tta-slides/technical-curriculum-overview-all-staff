@@ -120,8 +120,7 @@ Outcomes: Preparation for diverse technology roles (Developer, PM, Sales, Consul
 <!-- - Brief profiles of successful trainee outcomes. -->
 <!-- - Examples of trainees' career growth and achievements. -->
 
-
-<!-- TODO: linkedin job announcement images -->
+---
 
 ![](./assets/aizat.png)
 
