@@ -27,9 +27,10 @@ _paginate: false
 ---
 
 ## Program Overview
-Mission: Training non-traditional talent for roles in tech.
-Audience: Career changers, individuals without STEM backgrounds.
-Outcomes: Preparation for diverse technology roles (Developer, PM, Sales, Consultant, QA, Cybersecurity, etc.).
+
+- **Mission**: Training non-traditional talent for roles in tech.
+- **Audience**: Career changers, individuals without STEM backgrounds.
+- **Outcomes**: Preparation for diverse technology roles (Developer, PM, Sales, Consultant, QA, Cybersecurity, etc.).
 
 ---
 
@@ -133,6 +134,7 @@ Outcomes: Preparation for diverse technology roles (Developer, PM, Sales, Consul
 ![bg contain](./assets/alejandra.png)
 
 ---
+
 ![bg contain](./assets/alejandro.png)
 
 ---
@@ -194,6 +196,7 @@ Outcomes: Preparation for diverse technology roles (Developer, PM, Sales, Consul
 ![bg contain](./assets/jazmine.png)
 
 ---
+
 ![bg contain](./assets/john.png)
 
 ---
@@ -222,7 +225,6 @@ Outcomes: Preparation for diverse technology roles (Developer, PM, Sales, Consul
 ---
 
 ![bg contain](./assets/kiowa-2.png)
-
 
 ---
 
