@@ -57,6 +57,8 @@ Outcomes: Preparation for diverse roles (Developer, PM, Sales, Consultant, QA, C
 - Importance of adaptability, continuous learning, and practical problem-solving.
 - Strong integration of professional skills (communication, agile practices, teamwork).
 
+---
+
 ## Example Curriculum Flow
 
 - INTRO: Foundations (HTML/CSS, Object Oriented Programming (Ruby), Basic Web Development (Sinatra), REST API, workflow tools).
