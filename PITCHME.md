@@ -22,57 +22,91 @@ _paginate: false
 <!-- previous companies -->
 
 <!-- studied cs, built up a portfolio while teaching in China -->
-<!-- lucky enough early in my career to have a rich uncle to open a door when I moved back to Chicago -->
+<!-- lucky enough early in my career to have an uncle to open a door when I moved back to Chicago -->
 
 ---
 
 ## Program Overview
 
-- **Mission**: Training non-traditional talent for roles in tech.
-- **Audience**: Career changers, individuals without STEM backgrounds.
-- **Outcomes**: Preparation for diverse technology roles (Developer, PM, Sales, Consultant, QA, Cybersecurity, etc.).
+- **Problem**: Chicago area technology talent gap
+- **Mission**: Train local talent to close gap
+- **Audience**: Career changers, individuals without STEM backgrounds, ~30 years old (i.e. non-traditional)
+- **Outcomes**: Preparation for various technology roles (Developer, Project Manager, Sales, Consultant, Qualaity Assurance, Cybersecurity, etc.)
 
 ---
 
 ## Our Values
 
-- **Community**, Welcoming diverse backgrounds.
-- **Practical**, hands-on learning, portfolio of projects
-- **Market-Oriented**, continuous improvement and adaptability.
+- **Community**: Welcome diverse backgrounds, open door, office hours
+- **Practical Skills**: Hands-on learning, portfolio of projects, industry-recognized certifications
+- **Market-Oriented**: Continuous improvement, adaptability, focused on jobs and wages
 
-<!-- royal museum -->
+<!-- royal museum photo -->
 
 ---
 
-## Practical, Project-Based Learning
+## Practical Skills
 
 <!-- TODO: showcase images -->
-- Real-world, hands-on projects.
+- Real-world, hands-on projects
 
 <!-- TODO: screenshot -->
-- Automated testing and feedback loops.
+<!-- - Automated test suite feedback loops -->
 
-- Emphasis on creating professional portfolios (GitHub, Capstone projects).
+- Emphasis on creating professional portfolios.
   - https://news.dpi.dev
   - https://rfp.dpi.dev
 
+---
+
+![bg contain](./assets/link-in-bio-jose.png)
+
+---
+
+![bg contain](./assets/link-in-bio-iris.png)
+
+---
+
+
+<!-- TODO: in between projects -->
+
+---
+
+![bg contain](./assets/showcase-1.jpeg)
+
+---
+
+![bg contain](./assets/showcase-2.jpeg)
+
+---
+
+![bg contain](./assets/showcase-3.jpeg)
+
+---
+
+![bg contain](./assets/showcase-4.jpeg)
 
 ---
 
 ## Technical Stack & Tools
 
 <!-- Why? low barrier to entry, high practical use case -->
-- Languages and frameworks: Ruby, Rails, Sinatra, HTML, CSS, JavaScript.
-- Tools: VS Code, Git/GitHub, Render (deployment), Codespaces.
-- Use of automation and CI/CD for streamlined development.
+- **Languages and frameworks**: Ruby, Rails, Sinatra, HTML, CSS, JavaScript.
+- **Tools**: VS Code, Git/GitHub, Render (deployment), Codespaces.
 
 ---
 
-## T-Shaped Learning Philosophy
+<!-- ## T-Shaped Learning Philosophy -->
+
+![bg center](./assets/t-shaped-skills.webp)
+
+<!--
 
 - Broad foundational tech skills combined with deep expertise in specialized areas.
 - Importance of adaptability, continuous learning, and practical problem-solving.
 - Strong integration of professional skills (communication, agile practices, teamwork).
+
+-->
 
 ---
 
@@ -80,20 +114,24 @@ _paginate: false
 
 1. **INTRO**: HTML/CSS, object oriented programming, basic web development, REST API, workflow tools.
 2. **SDF**: Advanced web development, databases, authentication, authorization, version control, collaboration, security, product development, etc.
-3. **BRIDGE**: Continuous learning, launch plans, learning goal documents, next stack (eg Python/Django), data structures & algorithms, coding interview prep, etc.
+3. **BRIDGE**: Continuous learning, launch plans, learning goal documents, next stack (eg Python/Django, Java/Spring, etc.), data structures & algorithms, coding interview prep, etc.
 
 ---
 
 ## Measuring Impact & Outcomes
 
-- Proven trainee outcomes: **exceeding employer expectations**.
+- Proven trainee outcomes **exceeding employer expectations**.
 
 <!-- Finding jobs with us and on their own -->
 - Graduates successfully transitioning into diverse technology roles.
 
 <!-- Haneen, Manager feedback -->
 <!-- surveys -->
-- Positive industry and trainee feedback.
+<!-- - Positive industry and trainee feedback. -->
+
+---
+
+![](./assets/how-is-this-real.png)
 
 ---
 
