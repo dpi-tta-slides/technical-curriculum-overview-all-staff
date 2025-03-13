@@ -31,7 +31,7 @@ _paginate: false
 - **Problem**: Chicago area technology talent gap
 - **Mission**: Train local talent to close gap
 - **Audience**: Career changers, individuals without STEM backgrounds, ~30 years old (i.e. non-traditional)
-- **Outcomes**: Preparation for various technology roles (Developer, Project Manager, Sales, Consultant, Qualaity Assurance, Cybersecurity, etc.)
+- **Outcomes**: Prepared for various technology roles (Developer, Project Manager, Sales, Consultant, Qualaity Assurance, Cybersecurity, etc.). **Increased take home pay**
 
 ---
 
@@ -41,8 +41,6 @@ _paginate: false
 - **Practical Skills**: Hands-on learning, portfolio of projects, industry-recognized certifications
 - **Market-Oriented**: Continuous improvement, adaptability, focused on jobs and wages
 
-<!-- royal museum photo -->
-
 ---
 
 ## Practical Skills
@@ -50,7 +48,7 @@ _paginate: false
 <!-- TODO: showcase images -->
 - Real-world, hands-on projects
 
-<!-- TODO: screenshot -->
+<!-- TODO: screenshots -->
 <!-- - Automated test suite feedback loops -->
 
 - Emphasis on creating professional portfolios.
@@ -58,6 +56,20 @@ _paginate: false
   - https://rfp.dpi.dev
 
 ---
+
+<!-- GitHub Profile -->
+![bg contain](./assets/github-profile.png)
+
+---
+
+![bg contain](./assets/devto.png)
+
+---
+
+![bg contain](./assets/news-feed.png)
+
+---
+
 
 ![bg contain](./assets/link-in-bio-jose.png)
 
@@ -67,8 +79,49 @@ _paginate: false
 
 ---
 
+![bg contain](./assets/ruby-gym-dice-roll.gif)
 
-<!-- TODO: in between projects -->
+---
+
+![bg contain](./assets/cli-project-repo.png)
+
+---
+
+![bg contain](./assets/movie-cli-demo.gif)
+
+---
+
+![bg contain](./assets/sinatra-web-app-requirements-recipe.png)
+
+---
+
+![bg contain](./assets/sinatra-recipe.gif)
+
+---
+
+<!-- TODO: db modeling -->
+
+![bg contain](./assets/msm-match-the-target.png)
+
+---
+
+![bg contain](./assets/msm-spreadsheet.png)
+
+---
+
+![bg contain](./assets/msm-erd.png)
+
+---
+
+<!-- TODO: github -->
+
+---
+
+<!-- TODO: sdf lessons -->
+
+---
+
+<!-- TODO: sdf project -->
 
 ---
 
@@ -88,14 +141,6 @@ _paginate: false
 
 ---
 
-## Technical Stack & Tools
-
-<!-- Why? low barrier to entry, high practical use case -->
-- **Languages and frameworks**: Ruby, Rails, Sinatra, HTML, CSS, JavaScript.
-- **Tools**: VS Code, Git/GitHub, Render (deployment), Codespaces.
-
----
-
 <!-- ## T-Shaped Learning Philosophy -->
 
 ![bg center](./assets/t-shaped-skills.webp)
@@ -110,20 +155,28 @@ _paginate: false
 
 ---
 
+## Technical Stack & Tools
+
+<!-- Why? low barrier to entry, high practical use case -->
+- **Languages and frameworks**: Ruby, Rails, Sinatra, HTML, CSS, JavaScript
+- **Tools**: VS Code, Git/GitHub, Render (deployment), Codespaces
+
+---
+
 ## Example Curriculum Flow
 
-1. **INTRO**: HTML/CSS, object oriented programming, basic web development, REST API, workflow tools.
+1. **INTRO**: HTML/CSS, object oriented programming, basic web development, REST API, workflow tools
 2. **SDF**: Advanced web development, databases, authentication, authorization, version control, collaboration, security, product development, etc.
-3. **BRIDGE**: Continuous learning, launch plans, learning goal documents, next stack (eg Python/Django, Java/Spring, etc.), data structures & algorithms, coding interview prep, etc.
+3. **BRIDGE**: Continuous learning, launch plans, learning goal documents, certifications, next stack (eg Python/Django, Java/Spring, etc.), data structures & algorithms, coding interview prep, etc.
 
 ---
 
 ## Measuring Impact & Outcomes
 
-- Proven trainee outcomes **exceeding employer expectations**.
+- **Exceeding employer expectations**
 
 <!-- Finding jobs with us and on their own -->
-- Graduates successfully transitioning into diverse technology roles.
+- Graduates successfully transitioning into diverse technology roles (with us and on their own)
 
 <!-- Haneen, Manager feedback -->
 <!-- surveys -->
@@ -131,15 +184,15 @@ _paginate: false
 
 ---
 
-![](./assets/how-is-this-real.png)
+![bg contain](./assets/how-is-this-real.png)
 
 ---
 
 ## Challenges & Future Considerations
 
-- Scaling the program for broader audiences.
-- Balancing depth, effectiveness, and affordability.
-- Maintaining instructional quality and personalized feedback at scale.
+- Scaling the program for broader audiences
+- Balancing depth, effectiveness, and affordability
+- Maintaining instructional quality and personalized feedback at scale
 
 <!-- ai + outsourcing challenges investment in jr talent -->
 
