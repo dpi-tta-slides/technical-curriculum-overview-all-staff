@@ -8,7 +8,7 @@ _paginate: false
 
 # Workforce Technical Curriculum
 
-![](./assets/intro-banner.png)
+![](./assets/intro-banner.gif)
 
 ---
 
