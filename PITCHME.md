@@ -253,6 +253,29 @@ https://dpi-we.github.io/playlist/
 
 ---
 
+## Looking Ahead
+
+<!-- - Upcoming milestones and next steps. -->
+
+- Do you know anyone that would be interested in working with a trainee?
+- Thank you for your leadership and support
+
+
+<!-- 
+
+would love to be able to give every son/daughter of illinois a rich aunt/uncle to open a door (and keep them accountable)
+
+-->
+
+<!-- --- -->
+
+<!-- ## Q&A -->
+
+<!-- - Open discussion, gather feedback, answer questions. -->
+
+
+---
+
 ## Success Stories
 
 <!-- - Brief profiles of successful trainee outcomes. -->
@@ -406,25 +429,3 @@ https://dpi-we.github.io/playlist/
 ---
 
 ![bg contain](./assets/yanet.png)
-
----
-
-## Looking Ahead
-
-<!-- - Upcoming milestones and next steps. -->
-
-- Do you know anyone that would be interested in working with a trainee?
-- Thank you for your leadership and support
-
-
-<!-- 
-
-would love to be able to give every son/daughter of illinois a rich aunt/uncle to open a door (and keep them accountable)
-
--->
-
-<!-- --- -->
-
-<!-- ## Q&A -->
-
-<!-- - Open discussion, gather feedback, answer questions. -->
