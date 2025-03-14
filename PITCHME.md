@@ -32,7 +32,7 @@ _paginate: false
 - **Problem**: Chicago area technology talent gap
 - **Mission**: Train local talent to close gap
 - **Audience**: Career changers, individuals without STEM backgrounds, ~30 years old (i.e. non-traditional)
-- **Outcomes**: Prepared for various technology roles (Developer, Project Manager, Sales, Consultant, Qualaity Assurance, Cybersecurity, etc.). **Increased take home pay**
+- **Outcomes**: Prepared for various technology roles (Developer, Project Manager, Sales, Consultant, Quality Assurance, Cybersecurity, etc.). **Increased take home pay**
 
 ---
 
@@ -90,6 +90,8 @@ _paginate: false
 ---> **Interview**
 
 2. **Foundations**: Advanced web development, databases, authentication, authorization, version control, collaboration, security, product development, etc.
+
+---> **Showcase**
 
 3. **Bridge**: Continuous learning, launch plans, learning goal documents, certifications, next stack (eg Python/Django, Java/Spring, etc.), data structures & algorithms, coding interview prep, etc.
 
@@ -169,13 +171,15 @@ https://dpi-we.github.io/playlist/
 
 ---
 
-<!-- TODO: sdf lessons -->
-
 ![bg contain](./assets/delivery-tracker.png)
 
 ---
 
 ![bg contain](./assets/photogram.gif)
+
+---
+
+<!-- TODO: ideas spreadsheet, requirements -->
 
 ---
 
@@ -211,7 +215,7 @@ https://dpi-we.github.io/playlist/
 - **Exceeding employer expectations**
 
 <!-- Finding jobs with us and on their own -->
-- Graduates successfully transitioning into diverse technology roles (with us and on their own)
+- Graduates successfully transitioning into technology roles (with us and on their own)
 
 <!-- Haneen, Manager feedback -->
 <!-- surveys -->
