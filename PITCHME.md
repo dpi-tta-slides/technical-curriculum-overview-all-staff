@@ -8,16 +8,17 @@ _paginate: false
 
 # Workforce Technical Curriculum
 
+![](./assets/intro-banner.png)
+
 ---
 
-## Introduction
+## About Me
 <!-- Brief personal introduction and professional background. -->
 - Ian Heraty
 - Software Development Educator
+- Joined January 2023
 
 <!-- Your role and connection to the program. -->
-
-- Joined January 2023
 
 <!-- previous companies -->
 
@@ -43,17 +44,56 @@ _paginate: false
 
 ---
 
+<!-- community -->
+
+![bg contain](./assets/tech-and-paint.jpeg)
+
+---
+
+<!-- community -->
+
+![bg contain](./assets/community-office-hours-1.jpeg)
+
+---
+
+<!-- community -->
+
+![bg contain](./assets/community-office-hours-2.jpeg)
+
+---
+
 ## Practical Skills
 
-<!-- TODO: showcase images -->
+- Full-stack Web Development
 - Real-world, hands-on projects
-
-<!-- TODO: screenshots -->
-<!-- - Automated test suite feedback loops -->
-
 - Emphasis on creating professional portfolios.
-  - https://news.dpi.dev
-  - https://rfp.dpi.dev
+
+---
+
+<!-- ## T-Shaped Learning Philosophy -->
+
+![bg center](./assets/t-shaped-skills.webp)
+
+<!--
+
+- Broad foundational tech skills combined with deep expertise in specialized areas.
+- Importance of adaptability, continuous learning, and practical problem-solving.
+- Strong integration of professional skills (communication, agile practices, teamwork).
+
+-->
+---
+
+## Curriculum Flow
+
+1. **Intro**: HTML/CSS, object oriented programming, basic web development, REST API, workflow tools
+
+---> **Interview**
+
+2. **Foundations**: Advanced web development, databases, authentication, authorization, version control, collaboration, security, product development, etc.
+
+3. **Bridge**: Continuous learning, launch plans, learning goal documents, certifications, next stack (eg Python/Django, Java/Spring, etc.), data structures & algorithms, coding interview prep, etc.
+
+---> **Job**
 
 ---
 
@@ -70,12 +110,20 @@ _paginate: false
 
 ---
 
+![bg contain](./assets/discord.png)
+
+---
 
 ![bg contain](./assets/link-in-bio-jose.png)
 
 ---
 
 ![bg contain](./assets/link-in-bio-iris.png)
+
+---
+
+![bg contain](./assets/hello-world-codeblock.png)
+
 
 ---
 
@@ -91,6 +139,13 @@ _paginate: false
 
 ---
 
+<!-- TODO: some in between lessons -->
+
+![bg contain](./assets/rps-sinatra.png)
+
+---
+
+
 ![bg contain](./assets/sinatra-web-app-requirements-recipe.png)
 
 ---
@@ -98,8 +153,6 @@ _paginate: false
 ![bg contain](./assets/sinatra-recipe.gif)
 
 ---
-
-<!-- TODO: db modeling -->
 
 ![bg contain](./assets/msm-match-the-target.png)
 
@@ -113,15 +166,20 @@ _paginate: false
 
 ---
 
-<!-- TODO: github -->
+<!-- TODO: github workflow -->
+https://dpi-we.github.io/playlist/
+
+![](./assets/playlist-pr.png)
 
 ---
 
 <!-- TODO: sdf lessons -->
 
+![bg contain](./assets/delivery-tracker.png)
+
 ---
 
-<!-- TODO: sdf project -->
+![bg contain](./assets/photogram.gif)
 
 ---
 
@@ -139,35 +197,16 @@ _paginate: false
 
 ![bg contain](./assets/showcase-4.jpeg)
 
----
-
-<!-- ## T-Shaped Learning Philosophy -->
-
-![bg center](./assets/t-shaped-skills.webp)
-
-<!--
-
-- Broad foundational tech skills combined with deep expertise in specialized areas.
-- Importance of adaptability, continuous learning, and practical problem-solving.
-- Strong integration of professional skills (communication, agile practices, teamwork).
-
--->
-
+<!--  
 ---
 
 ## Technical Stack & Tools
 
-<!-- Why? low barrier to entry, high practical use case -->
+ Why? low barrier to entry, high practical use case
+
 - **Languages and frameworks**: Ruby, Rails, Sinatra, HTML, CSS, JavaScript
 - **Tools**: VS Code, Git/GitHub, Render (deployment), Codespaces
-
----
-
-## Example Curriculum Flow
-
-1. **INTRO**: HTML/CSS, object oriented programming, basic web development, REST API, workflow tools
-2. **SDF**: Advanced web development, databases, authentication, authorization, version control, collaboration, security, product development, etc.
-3. **BRIDGE**: Continuous learning, launch plans, learning goal documents, certifications, next stack (eg Python/Django, Java/Spring, etc.), data structures & algorithms, coding interview prep, etc.
+-->
 
 ---
 
