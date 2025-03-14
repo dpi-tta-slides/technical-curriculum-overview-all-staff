@@ -64,9 +64,9 @@ _paginate: false
 
 ## Practical Skills
 
-- Full-stack Web Development
+- Full Stack Web Development
 - Real-world, hands-on projects
-- Emphasis on creating professional portfolios.
+- Professional portfolios
 
 ---
 
