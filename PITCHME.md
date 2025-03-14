@@ -183,7 +183,10 @@ https://dpi-we.github.io/playlist/
 
 ---
 
-<!-- TODO: ideas spreadsheet, requirements -->
+## Capstone Project
+
+- Ideas spreadsheet
+- Functional requirements
 
 ---
 
