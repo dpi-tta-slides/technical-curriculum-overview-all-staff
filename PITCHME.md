@@ -118,10 +118,6 @@ _paginate: false
 
 ---
 
-![bg contain](./assets/link-in-bio-iris.png)
-
----
-
 ![bg contain](./assets/hello-world-codeblock.png)
 
 
