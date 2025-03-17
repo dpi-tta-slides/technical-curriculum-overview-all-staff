@@ -18,6 +18,8 @@ _paginate: false
 - Software Development Educator
 - Joined January 2023
 
+![bg contain right](./assets/ian1-avatar.jpg)
+
 <!-- Your role and connection to the program. -->
 
 <!-- previous companies -->
