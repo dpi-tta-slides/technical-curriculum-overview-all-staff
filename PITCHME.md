@@ -185,10 +185,23 @@ https://dpi-we.github.io/playlist/
 
 ---
 
-## Capstone Project
+![bg contain](./assets/rfp.png)
 
-- Ideas spreadsheet
-- Functional requirements
+---
+
+![bg contain](./assets/capstone-ideas-spreadsheet.png)
+
+---
+
+![bg contain](./assets/capstone-requirements.png)
+
+---
+
+![bg contain](./assets/capstone-requirements-erd.png)
+
+---
+
+![bg contain](./assets/capstone-requirements-sketch.png)
 
 ---
 
